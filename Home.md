@@ -12,7 +12,7 @@
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
-- [演習のカリキュラム](https://github.com/dsuz/programming-exercise-2022/wiki)
+- [C# プログラミング演習のカリキュラム](https://github.com/dsuz/programming-exercise-2022/wiki)
 - [Unity（ゲーム制作Ⅰ）のカリキュラム](https://github.com/dsuz/unity-game-dev1-1st-term-2022/wiki)
 - [昨年度のカリキュラム](https://github.com/dsuz/csharp-2021/wiki)
 
