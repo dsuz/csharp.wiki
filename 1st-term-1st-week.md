@@ -74,7 +74,7 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 
 # 変数 (string 型)
 
-[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs1/13002/1) をやりましょう。
+[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs1/13004/1) をやりましょう。
 
 ここで必ず覚えなければいけないのは次の事です。
 
@@ -94,13 +94,13 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 ## 参考資料
 
 - 『独習 C#』
-  - 2.2.1 変数の宣言
+  - 2.1 変数 ~ 2.1.1 変数の宣言
   - 2.2.7 型推論
   - 型について既に知っている人は、索引から string、文字列というキーワードを調べてみるとよいでしょう
 
 # 変数 (int 型)
 
-[paiza ラーニングの演習問題](https://paiza.jp/works/cs/trial/cs-trial-1/66008/2) をやりましょう。
+[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs1/13006/1) をやりましょう。
 
 ここで必ず覚えなければいけないのは次のことです。
 
@@ -114,9 +114,11 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 4. 整数 (int) に対しても var を使うことができる
 5. 整数は int 型だが、小数は double 型というものが用意されている
 
+引き続き演習2（以降）を解答していきましょう。
+
 ## 参考資料
 
-- 『独習 C#』3.1 算術演算子
+- 『独習 C#』3 演算子 ~ 3.1 算術演算子
 
 # 標準入力 (Console.ReadLine()) と、文字列型 (string) から整数型 (int) への変換
 
@@ -135,7 +137,7 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 
 # ランダムな数（乱数）を得る
 
-[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs1/13002/1) をやりましょう。
+[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs1/13005/1) をやりましょう。
 
 ここで使うのは次のことです。
 
