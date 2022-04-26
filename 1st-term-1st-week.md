@@ -91,6 +91,12 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 
 引き続き演習2, 3 を一緒に解答していきましょう。
 
+## 変数の概念
+
+![](https://www.greenowl5.com/gprogram/basic/img/b07_010.png)
+
+よくある変数の説明（[**プログラミングとゲームの杜**](https://www.greenowl5.com/gprogram/index.html) より）
+
 ## 参考資料
 
 - 『独習 C#』
