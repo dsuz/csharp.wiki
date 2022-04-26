@@ -147,7 +147,7 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 
 ここで使うのは次のことです。
 
-1. var random = new Random(); と書き、次の行に int n = random.Next(a, b); と書くと、n には a 以上 b **未満（「以下」ではない）**の整数が代入される
+1. var random = new Random(); と書き、次の行に int n = random.Next(a, b); と書くと、n には a 以上 b **未満（「以下」ではない）** の整数が代入される
    - これは Unity でゲームを作る時はあまり使わないので、今は覚えなくてもよいです
 
 # まとめ
