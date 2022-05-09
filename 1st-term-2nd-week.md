@@ -341,10 +341,10 @@ strList.RemoveAt(1);	// 要素の添え字を指定して削除することも�
 
 1. List を使う時はプログラムの先頭に "using System.Collections.Generic;" と追加する必要があります
    - これを忘れた時でも、Visual Studio を使っていれば指摘してもらえます
-2. 配列変数.Length で配列長を知ることができましたが、List の場合は List変数**.Count** で要素数を取れます
+2. 配列変数.Length で配列長を知ることができましたが、List の場合は **List変数.Count** で要素数を取れます
    - 最初の内は Visual Studio にガイドしてもらいながら慣れましょう
-3. 配列を List に変換したい時は 配列変数**.ToList()** で変換できる
-4. List を配列に変換したい時は List変数**.ToArray()** で変換できる
+3. 配列を List に変換したい時は **配列変数.ToList()** で変換できる
+4. List を配列に変換したい時は **List変数.ToArray()** で変換できる
 
 ## 参考資料
 
