@@ -62,10 +62,6 @@ else
 
 ブロックごとのインデントは必ず正しく保つこと。
 
-## 複雑な条件を指定する
-
-paiza ラーニングのレベルアップ問題集から [条件分岐メニュー](https://paiza.jp/works/mondai/conditions_branch/problem_index?language_uid=c-sharp) をやりましょう。
-
 ## switch 命令
 
 switch 命令については今はやりません。教科書に載っているので、興味があったら読んでみて使ってみるとよいでしょう。switch 命令を使う事で条件分岐を簡潔に書ける場合がありますが、switch で書けることはすべて if で書くことができます。
@@ -298,6 +294,8 @@ foreach (var item in array)
 [paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs4/13036/1) をやりましょう。
 
 ## break と continue
+
+これについては多重ループを学ぶ際に詳しいことを学びます。ここでは簡単な説明だけしておきます。
 
 break 命令を実行する (break; と書く）と、ループを強制的に中断して抜けることができる。
 
