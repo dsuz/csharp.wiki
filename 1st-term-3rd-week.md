@@ -136,7 +136,7 @@ HTML を使う以下の演習問題は一緒にやりましょう。
 ```c#
 Console.WriteLine("Hello");	// "Hello" が引数
 
-string str = "56 3 6 49";
+string str = "56, 3, 6, 49";
 string[] data = str.Split(',');	// ',' が引数であり、戻り値を変数 data に代入している
 int n = int.Parse(data[0]);		// data[0] が引数であり（値は "56"）、戻り値（整数に変換した値）を変数 n に代入している
 ```
