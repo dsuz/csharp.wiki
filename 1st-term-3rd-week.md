@@ -30,25 +30,25 @@ public class Program
 {
     public static void Main()
     {
-		int a = 5;
-		int b = 10;
-		
-		if (a >= 10)
-		{
-			if (b >= 10) // a >= 10 && b >= 10 と同じ
-			{
-				Console.WriteLine("どちらも 10 以上");
-			}
-			else	// ※1
-			{
-				Console.WriteLine("どちらかが 10 以上");
-			}
-		}
-		else if (b >= 10)	// ※2
-		{
-			Console.WriteLine("どちらかが 10 以上");
-		}
-		// ※1 と ※2 を合わせると a >= 10 || b >= 10 と同じ
+        int a = 5;
+        int b = 10;
+        
+        if (a >= 10)
+        {
+            if (b >= 10) // a >= 10 && b >= 10 と同じ
+            {
+                Console.WriteLine("どちらも 10 以上");
+            }
+            else    // ※1
+            {
+                Console.WriteLine("どちらかが 10 以上");
+            }
+        }
+        else if (b >= 10)    // ※2
+        {
+            Console.WriteLine("どちらかが 10 以上");
+        }
+        // ※1 と ※2 を合わせると a >= 10 || b >= 10 と同じ
     }
 }
 ```
@@ -147,7 +147,7 @@ int n = int.Parse(data[0]);		// data[0] が引数であり（値は "56"）、�
 
 1. [引数のデフォルト値](https://paiza.jp/works/cs/primer/beginner-cs6/10306/1)
 2. [名前付き引数を理解しよう](https://paiza.jp/works/cs/primer/beginner-cs6/10307/1)
-3. [可変長引数](https://paiza.jp/works/cs/primer/beginner-cs6/10308)
+3. [可変長引数](https://paiza.jp/works/cs/primer/beginner-cs6/10308/1)
 
 実は Console.WriteLine(), Console.Write() の引数は可変長引数です。
 
