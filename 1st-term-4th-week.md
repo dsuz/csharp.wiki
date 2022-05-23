@@ -97,7 +97,7 @@ Vector2 direction = new Vector2(h, v);
 
 # プロパティ
 
-[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs7/21007/1) をやりましょう。
+[paiza ラーニングの演習問題](https://paiza.jp/works/cs/primer/beginner-cs7/21008/1) をやりましょう。
 
 ここで覚えておかなければならないのは次のことです。
 
