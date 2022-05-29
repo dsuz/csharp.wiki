@@ -65,7 +65,7 @@ Unity メッセージの例は、Start(), Update(), OnCollisionEnter(2D)() な�
 
 # Unity でよく使われるもの
 
-Unity でよくつかわれるメソッド・変数（プロパティ）・メッセージについては [よく使われるもの一覧 (Unity)](https://github.com/dsuz/csharp-2021/wiki/1st-term-5th-week#%E3%82%88%E3%81%8F%E4%BD%BF%E3%82%8F%E3%82%8C%E3%82%8B%E3%82%82%E3%81%AE%E4%B8%80%E8%A6%A7-unity) に一覧してある。これらの内、[MonoBehaviour のリファレンス](https://docs.unity3d.com/ja/current/ScriptReference/MonoBehaviour.html)に含まれるものがどれかを確認しておくと、意外と少ないことがわかるでしょう。
+Unity でよく使われるメソッド・変数（プロパティ）・メッセージについては [よく使われるもの一覧 (Unity)](https://github.com/dsuz/csharp-2021/wiki/1st-term-5th-week#%E3%82%88%E3%81%8F%E4%BD%BF%E3%82%8F%E3%82%8C%E3%82%8B%E3%82%82%E3%81%AE%E4%B8%80%E8%A6%A7-unity) に一覧してある。これらの内、[MonoBehaviour のリファレンス](https://docs.unity3d.com/ja/current/ScriptReference/MonoBehaviour.html)に含まれるものがどれかを確認しておくと、意外と少ないことがわかるでしょう。
 
 # null
 
