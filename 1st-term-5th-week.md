@@ -51,7 +51,7 @@ GetComponent() も MonoBehaviour クラスのメソッドである。this.GetCom
 
 ## 参考資料
 
-- 『独習 C#』7.5.3 this キーワード
+- 『独習 C#』7.3.5 this キーワード
 
 # Unity メッセージ
 
