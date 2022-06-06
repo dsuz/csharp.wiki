@@ -7,6 +7,7 @@
 - [[1st-term-3rd-week]] - 論理演算子、入れ子構造の制御構文、多次元配列、メソッド、引数、戻り値
 - [[1st-term-4th-week]] - クラス、コンストラクター、public、private、static、プロパティ、オーバーロード
 - [[1st-term-5th-week]] - Unity 上の C#、MonoBehaviour、this、null、break、continue
+- [[1st-term-6th-week]] - エラーの種類、例外処理、Unity でのデバッグ実行、Dictionary、名前空間
 
 ## 第２ターム
 
