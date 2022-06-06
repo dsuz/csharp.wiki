@@ -126,15 +126,15 @@ using System.Collections.Generic;
 public class UnityComponent : MonoBehaviour	// 単純名
 {
     List<int> iList = new List<int>();
-	// （略）    
+    // （略）    
 }
 ```
 
 ```c#
 public class UnityComponent : UnityEngine.MonoBehaviour	// 完全修飾名
 {
-    .Collections.Generic.List<int> iList = new .Collections.Generic.List<int>();
-	// （略）    
+    System.Collections.Generic.List<int> iList = new System.Collections.Generic.List<int>();
+    // （略）    
 }
 ```
 
