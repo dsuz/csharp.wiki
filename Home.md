@@ -12,7 +12,7 @@
 ## 第２ターム
 - [[2nd-term-1st-week]] - enum（列挙型）、オブジェクト指向プログラミング - カプセル化とプロパティ、コーディング規約
 - [[2nd-term-2nd-week]] - 継承、多態性（ポリモーフィズム）
-- [[2nd-term-3rd-week]] - 
+- [[2nd-term-3rd-week]] - インターフェイスと実装、カードゲームの基本
 - [[2nd-term-4th-week]] - 
 - [[2nd-term-5th-week]] - 
 - [[2nd-term-6th-week]] - 
