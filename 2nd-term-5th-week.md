@@ -255,12 +255,6 @@ public event Action<int, string, ... , Tn> OnGameOver;
 
 ゲームプログラミングでは、マネージャーから「何かが起きた時（イベント）」に「たくさんの GameObject」に対して命令をしたい事がよくあり、event と System.Action を組み合わせるパターンはよく使う。
 
-## System.Func
-
-System.Action と System.Func の違いは、Action は戻り値なしだが、Func は戻り値があり、その型を含んでいる、という点である。System.Func はこの次に扱う「ラムダ式」で頻繁に使われる。
-
-System.Action<T0, T1, T2, ...> の Tn は全て「引数の型」だが、System.Func<T0, T1, T2, ..., Tn, **TResult**> については「Tn は引数の型で、**TResult は戻り値の型」**というルールを覚えておくこと。
-
 ## 参考資料
 
 - 独習 C#
