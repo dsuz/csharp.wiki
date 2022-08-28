@@ -15,7 +15,7 @@
 - [[2nd-term-3rd-week]] - インターフェイスと実装、カードゲームの基本
 - [[2nd-term-4th-week]] - ジェネリック メソッド、アルゴリズム入門（再帰呼び出し、素数判定）
 - [[2nd-term-5th-week]] - 値型と参照型、クラスと構造体、デリゲート、System.Action、System.Func
-- [[2nd-term-6th-week]] - 
+- [[2nd-term-6th-week]] - System.Func、匿名メソッド、ラムダ式、Linq
 - [[2nd-term-7th-week]] - 
 
 ## 第３ターム
