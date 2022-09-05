@@ -49,6 +49,7 @@ DOTween はアニメーションを簡単にプログラミングするための
 ## 参考資料
 
 - [DOTweenの教科書](https://zenn.dev/ohbashunsuke/books/20200924-dotween-complete)（一部無料公開されています）
+- [DOTweenのイージング一覧](https://game-ui.net/?p=835)
 
 # 課題
 
