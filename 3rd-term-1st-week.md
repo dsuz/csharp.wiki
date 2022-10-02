@@ -5,7 +5,7 @@
 # 準備1
 以下のアセットをプロジェクトにインポートします
 
-- [CSharp1-3-4.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-4.unitypackage)
+- [CSharp3-1.unitypackage](https://github.com/dsuz/csharp-2022/raw/master/Files/CSharp3-1.unitypackage)
 
 シーンでは Tilemap を使っています。また、FieldLeft, FieldRight シーンは実行中に互いに切り替わるので、両シーンを Scenes In Build に登録する必要があります。
 
