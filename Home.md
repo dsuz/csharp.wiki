@@ -19,6 +19,7 @@
 - [[2nd-term-7th-week]] - ラムダ式の活用例 (Linq, DOTween, UniRx)
 
 ## 第３ターム
+- [[3rd-term-1st-week]] - シングルトン パターンとその活用法
 
 ## 第４ターム
 
