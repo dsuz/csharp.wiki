@@ -6,8 +6,7 @@
 # 準備1
 以下のアセットを Unity プロジェクトにインポートします
 
-- [CSharp1-3-5-1.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-5-1.unitypackage)
-- [CSharp1-3-5-2.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-5-2.unitypackage)
+- [CSharp3-2.unitypackage](https://github.com/dsuz/csharp-2022/raw/master/Files/CSharp3-2.unitypackage)
 
 # 拡張メソッド
 
