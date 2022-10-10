@@ -9,10 +9,6 @@
 - [CSharp1-3-5-1.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-5-1.unitypackage)
 - [CSharp1-3-5-2.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-5-2.unitypackage)
 
-以下のファイルを展開し、.sln ファイルを Visual Studio で開きます
-
-- [CSharp1-3-5.zip](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-5.zip)
-
 # 拡張メソッド
 
 既存のクラスに自分で作ったメソッドを追加することができる。この時、追加したメソッドを「拡張メソッド」と呼ぶ。拡張メソッドは以下のように書いて追加することができる。
