@@ -52,9 +52,6 @@ static class Vector3Extensions
 
 # 参考資料
 
-- 例外処理 (try, catch)
-  - [C#入門編10: 例外処理を理解しよう (paiza)](https://paiza.jp/works/cs/primer/beginner-cs10)
-  - 独習 C# 9.2 - 例外処理
 - using （リソースの明示的な解放）
   - 独習 C# 5.4.1 テキストをファイルに書き込む の ３ファイルを確実にクローズする
   - 独習 C# 7.4.3 デストラクター の 補足 リソースの明示的な解放
