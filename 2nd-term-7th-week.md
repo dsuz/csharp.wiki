@@ -51,7 +51,7 @@ DOTween はアニメーションを簡単にプログラミングするための
 - [DOTweenの教科書](https://zenn.dev/ohbashunsuke/books/20200924-dotween-complete)（一部無料公開されています）
 - [DOTweenのイージング一覧](https://game-ui.net/?p=835)
 
-# 課題
+# 課題（10点）
 
 自分の作っているプログラムに DOTween とラムダ式を使った処理を追加せよ。追加したら、GitHub を使ってその箇所のリンクを提出せよ。
 
