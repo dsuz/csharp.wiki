@@ -35,7 +35,7 @@ System.Action<T0, T1, T2, ...> の Tn は全て「引数の型」だが、System
 
 ソリューションを "2 Lambda Expression Exercise" プロジェクトに切り替え、Program.cs を開き、以下の課題に解答せよ。
 
-## 課題1
+## 課題1（1点）
 
 以下のように変数 stringArray が宣言されている。
 
@@ -45,7 +45,7 @@ string[] stringArray = { "banana", "orange", "kiwi", "apple", "pineapple" };
 
 Linq を使って、stringArray から「文字列の長さが 5 文字より長い要素」を抽出し、出力せよ
 
-## 課題2
+## 課題2（1点）
 
 以下のように変数 intArray が宣言されている。
 
@@ -63,6 +63,6 @@ Linq を使って、intArray から偶数を抽出し、出力せよ
 
 # 課題
 
-## 課題3
+## 課題3（5点）
 
 今までに作ったプログラムから、ラムダ式を使って記述が簡単にできるものを探し、ラムダ式を使った記述方法に変更せよ。変更したら、GitHub を使ってその箇所のリンクを提出せよ。
