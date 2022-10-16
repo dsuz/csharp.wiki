@@ -20,7 +20,7 @@
 
 ## 第３ターム
 - [[3rd-term-1st-week]] - シングルトン パターンとその活用法
-- [[3rd-term-2nd-week]] - using によるリソースの明示的な解放、拡張メソッド
+- [[3rd-term-2nd-week]] - 拡張メソッド、IComparable、演算子のオーバーロード、ToString() のオーバーライド
 
 ## 第４ターム
 
