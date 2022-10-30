@@ -5,13 +5,14 @@
 - 条件付きブレークポイント
 
 # 準備
-[CSharp1-4-4.zip ](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-4-4.zip)をダウンロードして展開し、.sln ファイルを Visual Studio で開きます。
+1. [CSharp3-4.zip](https://github.com/dsuz/csharp-2022/raw/master/Files/CSharp3-4.zip) をダウンロードして展開し、.sln ファイルを Visual Studio で開く
+2. [CSharp3-4.unitypackage](https://github.com/dsuz/csharp-2022/raw/master/Files/CSharp3-4.unitypackage) をダウンロードし、Unity のプロジェクトにインポートする
 
 # デストラクター
 
 コンストラクターは、何もない状態からインスタンスをメモリ上に生成し、変数に格納する処理だ、というような説明を以前にした。型が構造体である場合は値を格納し、クラスである場合は参照を格納する。
 
-一方、デストラクターとは「値を破棄する時に実行される処理」である。デストラクタは以下のように書ける。
+一方、デストラクターとは「インスタンスを破棄する時に実行される処理」である。デストラクタは以下のように書ける。
 
 ```c#
 class MyClass
@@ -23,7 +24,7 @@ class MyClass
 }
 ```
 
-デストラクターはインスタンスが破棄される時に呼び出されるが、通常の C# ではインスタンスの破棄は「そのインスタンスの参照元が全てなくなった**後**」に行われる。「後」というのはなくなってすぐ、というわけではなく、なくなった後に「ガベージコレクション」という処理が実行された後に破棄される。従って、参照していない（プログラムからは一切使われていない）状態になってから、メモリが解放されるまでにタイムラグがある、ということになる。
+デストラクターはインスタンスが破棄される時に呼び出されるが、通常の C# ではインスタンスの破棄は「そのインスタンスの参照が全てなくなった**後**」に行われる。「後」というのはなくなってすぐ、というわけではなく、なくなった後に「ガベージコレクション」という処理が実行された後に破棄される。従って、参照していない（プログラムからは一切使われていない）状態になってから、メモリが解放されるまでにタイムラグがある、ということになる。
 
 ## 明示的な破棄
 
@@ -49,7 +50,7 @@ class MyClass
 You are trying to create a MonoBehaviour using the 'new' keyword.  This is not allowed.  MonoBehaviours can only be added using AddComponent(). Alternatively, your script can inherit from ScriptableObject or no base class at all
 ```
 
-（※２）例えば、コンポーネント クラスのコンストラクターで GameObjcect の name を取得しようとすると以下のエラーが出力される。
+（※２）例えば、コンポーネント クラスのコンストラクターで GameObject の name を取得しようとすると以下のエラーが出力される。
 
 ```
 UnityException: get_gameObject is not allowed to be called from a MonoBehaviour constructor (or instance field initializer), call it in Awake or Start instead. Called from MonoBehaviour 'ComponentName' on game object 'GameObjectName'.
@@ -82,6 +83,23 @@ Unity の場合は GameObject のインスタンスを破棄する時に [Destro
 Unity では前述のリンク先のマニュアルにある通り、Destroy メソッドによって破棄を命令された後の Update 後に破棄される。破棄された後はインスタンス変数は null になり、シーンからも消えるが、C# 的には実は破棄されていない。Unity 的に GameObject が破棄された後に、さらに C# 的に破棄が行われる。つまり一般的な C# と破棄の取り扱いが異なる。
 
 これにより、OnDestroy() のコールバックを実行したり、特に難しく考えることなく破棄を行うことができるが、メモリが解放されることは破棄されて即行われるわけではないことは知っておいた方がよいでしょう。
+
+## Unity と C# (.NET Framework/Mono) のオブジェクトライフサイクルの違い
+
+|                                          | 通常のクラス・構造体       | IDisposable                                                  | GameObject                                     | コンポーネント                                               |
+| ---------------------------------------- | -------------------------- | ------------------------------------------------------------ | ---------------------------------------------- | ------------------------------------------------------------ |
+| インスタンス化                           | new                        | new                                                          | new,  Instantiate, または Hierarchy に配置する | GameObject.AddComponent() 等により GameObject にコンポーネントを追加する、プレハブに追加しておき Instantiate する |
+| 破棄                                     | GC（※1）                   | GC （※1）, using スコープを抜けた時（※2）, または Dispose() が呼ばれた時（※2） | Destroy()（※3）                                | Destroy()（※3）（※4）                                        |
+| インスタンス化する時に処理をさせたい場合 | コンストラクターに記述する | コンストラクターに記述する                                   | -                                              | Start(), Awake(), OnEnable() 等に記述する                    |
+| 破棄される時に処理をさせたい場合         | デストラクターに記述する   | デストラクターまたは IDisposable.Dispose() に記述する        | -                                              | OnDestroy(), OnDisable() 等に記述する                        |
+
+（※1）ガベージ コレクション
+
+（※2）この時にメモリは即時解放される
+
+（※3）Destroy した後にはもうアクセスできなくなるが、実際にはメモリ上には存在している。この後、ガベージコレクションによりメモリが解放される
+
+（※4）コンポーネントを Destroy() すると、GameObject から Remove される
 
 # 属性 (attribute)
 
