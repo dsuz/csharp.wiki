@@ -88,7 +88,7 @@ Assets\_4-3\Preprocessor Directives\MyEditorScript.cs(10,31): error CS0246: The 
 2. Editor フォルダについて
    - [Unity ユーザーマニュアル - 特殊なフォルダー名](https://docs.unity3d.com/ja/2018.4/Manual/SpecialFolders.html)
 
-# C# において配列は値型か、参照型か
+# 閑話休題: C# において配列は値型か、参照型か
 
 以下のプログラムとその実行結果から、C# において配列は値型か参照型か議論し結論を導け。
 
