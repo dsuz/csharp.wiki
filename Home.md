@@ -27,6 +27,7 @@
 - [[3rd-term-6th-week]] - タプル、プリプロセッサ ディレクティブ、Physics.Raycast()、演習問題
 
 ## 第４ターム
+- [[4th-term-1st-week]] - デリゲートの復習（デリゲート, ラムダ式, System.Action, System.Func）
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
