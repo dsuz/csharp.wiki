@@ -57,12 +57,14 @@ public class DelegateTest : MonoBehaviour
     // マウスのスクリーン座標を出力する。EventTrigger から呼ばれるためのメソッド。
     public void ShowMousePosition(BaseEventData bed)
     {
-        PointerEventData pev = (PointerEventData) bed;
+        PointerEventData pev = (PointerEventData)bed;
         print(pev.position);
     }
 
     public void Test1() { }
-    public bool Test2 (BaseEventData bed) { return true; }
+    public bool Test2() { return true; }
+    public bool Test3(BaseEventData bed) { return true; }
+
 }
 ```
 
