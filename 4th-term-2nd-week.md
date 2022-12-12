@@ -29,9 +29,17 @@
 - 3D の場合 - [ContactPoint.normal](https://docs.unity3d.com/ScriptReference/ContactPoint-normal.html)
 - 2D の場合 - [ContactPoint2D.normal](https://docs.unity3d.com/ScriptReference/ContactPoint2D-normal.html)
 
-# 線分の交差を判定する
+# 線分の交差を判定し、交点の座標を求める
 
-/3 Cross lines (Intersection)/Enclosure シーンを実行し、画面をドラッグして線で囲むと、その中のオブジェクトが消えます。これはプログラムとしては以下のことをしています。
+/3 Simple Intersection (Crossing Lines)/Crossing Lines シーンを実行し、画面の説明に従って点 A, B, P, Q をドラッグすると、線分 AB と PQ の交差判定をして交差している時は交点座標を計算し、黒い点が交点に表示される。
+
+![](https://user-images.githubusercontent.com/4126881/207079651-ff2bcacc-8d78-45ed-be56-4405e96cec7d.gif)
+
+このサンプルにより「外積を使って線分の交差を判定し、交点の座標を求める）方法を学ぶ。
+
+# 応用（線が閉じていることを判定する）
+
+/4 Enclosure/Enclosure シーンを実行し、画面をドラッグして線で囲むと、その中のオブジェクトが消えます。これはプログラムとしては以下のことをしています。
 
 1. ドラッグした座標に曲線を描く
 2. 曲線を線分の集まりとして、線分が交差していることを判定する（ここで外積を使う）
