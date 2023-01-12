@@ -1,7 +1,7 @@
 # 今回のテーマ
 
 - 外積 (Cross Product) と法線ベクトル (Normal Vector)
-
+- 線分の交差判定
 
 # 準備
 [CSharp4-2.unitypackage](https://github.com/dsuz/csharp-2022/raw/master/Files/CSharp4-2.unitypackage) をダウンロードして Unity のプロジェクトにインポートする。Assets/4-2 Cross Product/ 以下に今回の内容がある。
