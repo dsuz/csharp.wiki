@@ -21,7 +21,7 @@
 ## 第３ターム
 - [[3rd-term-1st-week]] - シングルトン パターンとその活用法
 - [[3rd-term-2nd-week]] - 拡張メソッド、IComparable、演算子のオーバーロード、ToString() のオーバーライド
-- [[3rd-term-3rd-week]] - アップキャスト、ダウンキャスト、イテレーター
+- [[3rd-term-3rd-week]] - アップキャスト、ダウンキャスト、イテレーターとコルーチン
 - [[3rd-term-4th-week]] - オブジェクトの生成と破棄について、.NET (C#) と Unity の違い
 - [[3rd-term-5th-week]] - ジェネリック、パーシャルクラス、UnityEvent 活用法
 - [[3rd-term-6th-week]] - タプル、プリプロセッサ ディレクティブ、Physics.Raycast()、演習問題
