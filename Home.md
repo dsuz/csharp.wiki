@@ -31,6 +31,7 @@
 - [[4th-term-2nd-week]] - 外積、法線ベクトル、線分の交差判定
 - [[4th-term-3nd-week]] - 内積
 - [[4th-term-4th-week]] - ハッシュテーブル
+- [[4th-term-5th-week]] - デザインパターンを比較する（Observer パターン）
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
