@@ -158,7 +158,7 @@ HTML についての [paiza ラーニングの演習問題](https://paiza.jp/wor
 
 以下の事柄は基本的であるため、教科書には載っていません。paiza ラーニングの動画を見る、試してみる、人に聞いてみる、他の教科書を見るなどして学んで下さい。
 
-1. Console.WriteLine() について（標準出力
+1. Console.WriteLine() について（標準出力）
 2. Console.ReadLine() について（標準入力）
 3. 文字列と文字列は + で連結できる
 4. 各型 (string, int) の基本的な使い方
