@@ -38,7 +38,7 @@ Unity でまず覚えなければならないのは、以下のクラスです�
 
 1. [RPGの敵クラスを作ろう](https://paiza.jp/works/cs/primer/beginner-cs7/21003/1)
 2. [引数と戻り値のあるメソッドを作ろう](https://paiza.jp/works/cs/primer/beginner-cs7/21004/1)
-3. [アクセス修飾子を理解しよう](https://paiza.jp/works/cs/primer/beginner-cs7/21005)
+3. [アクセス修飾子を理解しよう](https://paiza.jp/works/cs/primer/beginner-cs7/21005/1)
 
 ## 参考資料
 
