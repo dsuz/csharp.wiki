@@ -47,6 +47,6 @@
 4. Polygon Collider 2D と接触しているコライダーをすべて破棄する
 
 # 参考
-[コロプラ エンジニア 技術テスト 過去問 2021](https://be-ars.colopl.co.jp/company/test2021.html)
+~[コロプラ エンジニア 技術テスト 過去問 2021](https://be-ars.colopl.co.jp/company/test2021.html)~
 
-過去問1 が外積を使った衝突判定の問題です
+~過去問1 が外積を使った衝突判定の問題です~
