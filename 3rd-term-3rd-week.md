@@ -43,7 +43,7 @@ Unity のコルーチンはこのような処理（Update() ごとの MoveNext()
 コルーチンを使った場合も、同様にパフォーマンスが落ちることから、Unity は内部的に Update() で MoveNext() を呼んでいるであろうことが推測できる。
 
 ## IEnumerable
-[IEnumerable](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.ienumerable) は反復処理をサポートする列挙子を公開するインターフェイスである。というと難しいが、この型の値を foreach ループの in の後ろに置くことで、次の yield return まで処理を実行し、最後まで処理が終わったらループを抜けるという処理を書ける。
+[IEnumerable](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.ienumerable) は反復処理をサポートする列挙子を公開するインターフェイスである。というと難しいが、この型の値を foreach ループの in の後ろに置くことで、各要素に対して処理を実行し、最後の要素に対する処理が終わったらループを抜けるという処理を書ける。
 
 ### Collection との関係
 foreach ループの in の後ろには、配列・List・Dictionary 等の Collection を置くことができる。この事は言い換えると、「in の後ろには IEnumerable インターフェイスを実装した型の値を置くことができる。Collection は IEnumerable を実装している。IEnumerable を実装していない型の値は in の後ろに置くことはできない。」ということである。
