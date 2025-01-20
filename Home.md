@@ -31,7 +31,7 @@
 - [[4th-term-2nd-week]] - 外積、法線ベクトル、線分の交差判定
 - [[4th-term-3nd-week]] - 内積
 - [[4th-term-4th-week]] - ハッシュテーブル
-- [[4th-term-5th-week]] - 深さ優先探索
+- [[4th-term-5th-week]] - 深さ優先探索 (Depth First Search, DFS)
 - [[extra:-design-pattern]] - デザインパターンを比較する（Observer パターン）
 
 ## 関連ページ
