@@ -9,7 +9,7 @@
 
 グラフとは、頂点（ノード）を辺で繋いだもの。Unity のアニメーターコントローラーや Visual Scripting もグラフである。
 
-vertex の複数形は vertexes ではなく vertices です。
+※vertex の複数形は vertexes ではなく vertices です。
 
 # 探索とは
 
