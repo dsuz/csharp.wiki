@@ -32,6 +32,7 @@
 - [[4th-term-3nd-week]] - 内積
 - [[4th-term-4th-week]] - ハッシュテーブル
 - [[4th-term-5th-week]] - 深さ優先探索 (Depth First Search, DFS)
+- [[4th-term-6th-week]] - 幅優先探索 (Breadth First Search, BFS)
 - [[extra:-design-pattern]] - デザインパターンを比較する（Observer パターン）
 
 ## 関連ページ
