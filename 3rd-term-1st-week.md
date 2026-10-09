@@ -30,6 +30,8 @@
 # 参考資料
 
 - 独習 C# 7.5.3 - シングルトン パターン
+- [Level up your code with game programming patterns](https://unity.com/resources/level-up-your-code-with-game-programming-patterns)
+- [デザインパターンとSOLIDでコードをレベルアップする](https://unity.com/ja/resources/design-patterns-solid-ebook) 前述の資料の日本語訳
 
 # シングルトン パターンの実装方法
 
